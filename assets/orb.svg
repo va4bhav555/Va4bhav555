@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" fill="none">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#10241E"/><stop offset="1" stop-color="#080B0A"/></radialGradient>
+ <radialGradient id="orb" cx="35%" cy="28%" r="75%"><stop stop-color="#D8FFE9"/><stop offset=".13" stop-color="#65E6A0"/><stop offset=".42" stop-color="#168B58"/><stop offset=".72" stop-color="#073D2C"/><stop offset="1" stop-color="#020B08"/></radialGradient>
+ <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D8FFE9" stop-opacity=".8"/><stop offset=".5" stop-color="#42D98B" stop-opacity=".08"/><stop offset="1" stop-color="#B6FFD6" stop-opacity=".7"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="20"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="4"/></filter>
+ <clipPath id="clip"><circle cx="850" cy="258" r="154"/></clipPath>
+</defs>
+<rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+<g opacity=".18" stroke="#65E6A0"><path d="M0 90H1200M0 170H1200M0 250H1200M0 330H1200M0 410H1200"/><path d="M120 0V520M240 0V520M360 0V520M480 0V520M600 0V520M720 0V520M840 0V520M960 0V520M1080 0V520"/></g>
+<circle cx="850" cy="258" r="184" fill="#2DE58C" opacity=".14" filter="url(#glow)"/>
+<ellipse cx="850" cy="260" rx="225" ry="78" transform="rotate(-24 850 260)" stroke="url(#ring)" stroke-width="2"/>
+<ellipse cx="850" cy="260" rx="225" ry="78" transform="rotate(35 850 260)" stroke="url(#ring)" stroke-width="1.5" opacity=".55"/>
+<circle cx="850" cy="258" r="154" fill="url(#orb)"/>
+<g clip-path="url(#clip)" opacity=".23" stroke="#C7FFE0" stroke-width="1">
+<ellipse cx="850" cy="258" rx="150" ry="48"/><ellipse cx="850" cy="258" rx="150" ry="95"/><ellipse cx="850" cy="258" rx="60" ry="150"/><ellipse cx="850" cy="258" rx="112" ry="150"/>
+<path d="M690 258H1010M700 200H1000M700 316H1000"/>
+</g>
+<circle cx="798" cy="202" r="17" fill="#E7FFF0" opacity=".45" filter="url(#shadow)"/>
+<circle cx="798" cy="202" r="7" fill="#F1FFF6"/>
+<circle cx="1000" cy="143" r="4" fill="#A9FFD0"/><circle cx="666" cy="345" r="3" fill="#A9FFD0"/>
+<g font-family="Inter,Arial,sans-serif" fill="#E9FFF2">
+<text x="76" y="105" font-size="16" letter-spacing="5" fill="#70DFA2">PERSONAL PROFILE / 001</text>
+<text x="72" y="226" font-size="76" font-weight="700" letter-spacing="-4">VAIBHAV</text>
+<text x="77" y="272" font-size="22" fill="#9AB8A7" letter-spacing="2">BUILDING • LEARNING • EXPLORING</text>
+<path d="M78 316H410" stroke="#42D98B" stroke-width="2"/>
+<text x="78" y="360" font-size="17" fill="#B6CFC0">A student developer interested in software,</text>
+<text x="78" y="388" font-size="17" fill="#B6CFC0">AI and turning ideas into useful projects.</text>
+<text x="78" y="465" font-size="13" fill="#5E8D72" letter-spacing="3">INDEPENDENTLY BUILT · CONTINUOUSLY ITERATING</text>
+</g>
+</svg>
