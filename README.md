@@ -55,17 +55,6 @@
   <img src="https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=FFFFFF" />
 </p>
 
-### / GitHub overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=va4bhav555&show_icons=true&hide_border=true&bg_color=080B0A&title_color=65E6A0&icon_color=65E6A0&text_color=D5E6DC&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=va4bhav555&layout=compact&hide_border=true&bg_color=080B0A&title_color=65E6A0&text_color=D5E6DC" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=va4bhav555&hide_border=true&background=080B0A&ring=65E6A0&fire=65E6A0&currStreakLabel=65E6A0&sideLabels=D5E6DC&dates=91A99A&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
-</p>
-
 ---
 
 <p align="center">
